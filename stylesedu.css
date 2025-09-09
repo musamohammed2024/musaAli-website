@@ -1,0 +1,76 @@
+body {
+  background-color: #f1f1f1
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'kumbh Sans', sans-serif
+}
+.nav__containder {
+  display: flex;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.main {
+  background-color: blue; 
+  height: 10vh;
+  padding: 20px 10px;
+}
+
+
+    .nav__containder {
+            width: 100%;
+        display: flex;
+        margin-top: 10px;
+    }
+    .nav__containder ul {
+      padding: 10px 5 px;
+      color: #fff;
+      display: flex;
+      width: 100%;
+    }
+    .nav__containder a {
+      color: #fff;
+      padding: 5px 100px;
+      text-align: center;
+      list-style: none;
+      text-decoration: none;
+      align-items: center;
+      font-size: 24px  
+    }
+    .nav__containder li {
+      list-style: none;
+    }
+    /*
+  .image {
+    padding: 50px 50px;
+    height: 25px;
+    width: 25px;
+  }
+  #photo {
+    padding: 50px 50px;
+    height: 250px;
+    width: 250px;
+  }*/
+
+.content h1 {
+  padding: 10px 10px;
+  
+}
+  .education h2 {
+    padding: 5px 10px;
+    margin-top: 20px;
+  }
+
+  .training h2 {
+    padding: 5px 5px;
+  }
+  .education ul {
+    padding: 15px 40px;
+  }
+  .training ul {
+    padding: 10px 40px;
+  }
